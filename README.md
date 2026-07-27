@@ -36,6 +36,14 @@
 - **BSU (Baby Shark Universe)** — 이더리움 기반 NFT·토큰 서비스 허브. NFT·토큰 에어드랍, ERC20 토크노믹스 관리 웹, 스마트 컨트랙트 배포·관리·테스트 툴 (React/TS, Immutable X·이더리움, MetaMask, ERC20)
 - **도뉴 (DONUE)** ([donue.co.kr](https://donue.co.kr/)) — 전자계약 SaaS 랜딩 및 피르마체인 기반 계약서 위·변조 검증 도구 (React/TS, Gatsby, 피르마체인 검증, crypto-js)
 
+### 그 이전
+- **경진텍스 (2016.02 ~ 2021.06)** — ERP 서비스 개발·운영 (약 5년)
+- **지앤비교육 (2012.08 ~ 2015.10)** — 스마트개발팀, 영어 교육용 안드로이드 앱 개발
+
+## 수상 · 학력
+- **수상·자격** — Microsoft Imagine Cup Korea Final 금상 (2012) · MS ‘My First and Greatest App’ Greatest App (2013) · XNA Game App Development 수료 (2011)
+- **학력** — 명지전문대학교 정보통신학과 졸업 (2013)
+
 ## 성과 (Impact)
 
 - **대규모 트래픽 대응 (마이비 애드체인)** — 빠른 출시를 위해 최적화 없이 런칭된 오퍼월을, 매체 규모 확장에 맞춰 단계적으로 최적화(첫 적용 앱 DAU 약 1만 → 똑닥 약 10만 1차 최적화 → 최대 고객 케이뱅크 앱 DAU 약 100만·오퍼월 평균 DAU 약 30만 상정). 첫 진입 통신량 약 80%↓(29→6건) — React Query 캐싱·중복 제거 + IntersectionObserver lazy-load + 스켈레톤을 kill-switch 기반 점진 적용. 서버 최적화 병행으로 처리 한계 2~3천 → 5천 RPS(DB 피크 50%↓)로 확대. 부하 테스트용 유저 시나리오·엔드포인트 가중치 매트릭스 직접 작성.
