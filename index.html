@@ -144,6 +144,9 @@
   .tl p{color:var(--fg-2);font-size:14px;margin-bottom:13px;max-width:760px;line-height:1.75}
   .tl p b{color:var(--fg)}
   .tl .metrics{margin:0 0 14px}.tl .metric{min-width:100px;padding:9px 13px}.tl .metric .v{font-size:16.5px}
+  .tl ul{list-style:none;display:flex;flex-direction:column;gap:7px;margin:0 0 14px}
+  .tl ul li{position:relative;padding-left:18px;font-size:14px;color:var(--fg-2);line-height:1.65}
+  .tl ul li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:2px;background:var(--accent);opacity:.8}
 
   /* award list (vertical) */
   .award{list-style:none;display:flex;flex-direction:column;gap:7px;margin:0}
@@ -463,7 +466,12 @@
         <div class="tl-dot"></div>
         <div class="kicker">1SelfWorld · 2024.09 – 현재</div>
         <h3>마이비 · 마이비 애드체인</h3>
-        <p>리워드 슈퍼앱과 애드네트워크의 웹·앱 프론트엔드. 위 프로젝트·성과 참조.</p>
+        <p>리워드 슈퍼앱과 애드네트워크의 웹·앱 프론트엔드를 담당합니다. (상세: 위 프로젝트·성과)</p>
+        <ul>
+          <li>마이비 — Flutter 앱 · 인앱 웹서비스 다수</li>
+          <li>마이비 애드체인 — 매체 연동 웹 · 오퍼월</li>
+          <li>애드체인 운영 대시보드 — Fully AI 개발</li>
+        </ul>
       </div>
 
       <div class="tl rv">
@@ -475,8 +483,15 @@
           <div class="metric"><div class="v">4.4 ★</div><div class="k">금융 카테고리</div></div>
           <div class="metric"><div class="v">iOS · AOS</div><div class="k">양대 마켓</div></div>
         </div>
-        <p>Cosmos 계열 퍼블릭 메인넷 피르마체인의 모바일 지갑 앱(스테이킹·거버넌스)과 운영 도구 —
-          테스트넷 Faucet, VestingAccount용 Genesis Convert, IBC 데이터 시각화·분석 웹, BWB NFT 갤러리, 랜딩.</p>
+        <p>Cosmos 계열 퍼블릭 메인넷 피르마체인의 지갑 앱과 메인넷 운영 도구를 개발했습니다.</p>
+        <ul>
+          <li>피르마체인 모바일 지갑 앱 — 스테이킹·거버넌스·생체인증</li>
+          <li>테스트넷 Faucet 웹 서비스</li>
+          <li>VestingAccount용 Genesis Convert 도구</li>
+          <li>IBC 데이터 시각화·분석 웹</li>
+          <li>BWB 행사용 NFT 갤러리</li>
+          <li>피르마체인 랜딩 페이지</li>
+        </ul>
         <div class="stack">
           <span>React</span><span>TypeScript</span><span>React Native</span>
           <span class="ghost">Apollo GraphQL</span><span class="ghost">Ledger 연동</span><span class="ghost">Chain SDK</span>
@@ -497,8 +512,13 @@
         <div class="tl-dot"></div>
         <div class="kicker">FIG · BSU (Baby Shark Universe) · 2023.12 – 2024.08</div>
         <h3>BSU — 이더리움 NFT · 토큰 서비스</h3>
-        <p>이더리움 기반 서비스 허브와 NFT·토큰 서비스. 에어드랍, ERC20 토크노믹스 관리 웹,
-          스마트 컨트랙트 배포·관리·테스트 툴(NFT·에어드랍·이벤트·소각)을 직접 구축.</p>
+        <p>이더리움 기반 블록체인 서비스 허브와 NFT·토큰 서비스를 개발했습니다.</p>
+        <ul>
+          <li>이더리움 기반 블록체인 서비스 허브</li>
+          <li>NFT·토큰 에어드랍 서비스</li>
+          <li>ERC20 토크노믹스 관리 웹</li>
+          <li>스마트 컨트랙트 배포·관리·테스트 툴 — NFT·에어드랍·이벤트·소각</li>
+        </ul>
         <div class="stack">
           <span>React</span><span>TypeScript</span>
           <span class="ghost">Immutable X · 이더리움</span><span class="ghost">MetaMask</span><span class="ghost">ERC20</span>
@@ -509,8 +529,11 @@
         <div class="tl-dot"></div>
         <div class="kicker">FIG · 도뉴 (DONUE) · 2021.08 – 2024.08</div>
         <h3>도뉴 — 블록체인 전자계약</h3>
-        <p>전자계약 SaaS의 서비스 랜딩과 <b>피르마체인 기반 계약서 위·변조 검증 도구</b> —
-          블록체인에 문서 해시를 기록해 종이계약과 동일한 법적 효력을 검증.</p>
+        <p>전자계약 SaaS 도뉴의 웹 서비스를 개발했습니다.</p>
+        <ul>
+          <li>도뉴 서비스 랜딩 페이지</li>
+          <li><b style="color:var(--fg)">피르마체인 기반 계약서 위·변조 검증 도구</b> — 블록체인에 문서 해시를 기록해 종이계약과 동일한 법적 효력 검증</li>
+        </ul>
         <div class="stack">
           <span>React</span><span>TypeScript</span>
           <span class="ghost">Gatsby</span><span class="ghost">피르마체인 검증</span><span class="ghost">crypto-js</span>
@@ -527,8 +550,11 @@
         <div class="tl-dot"></div>
         <div class="kicker">경진텍스 · 2016.02 – 2021.06</div>
         <h3>수기 장부 전산화 · 사내 ERP 구축</h3>
-        <p>원단 판매 현장에서 수기로 관리되던 장부·재고·거래 업무를 직접 전산화했습니다.
-          현장 업무를 이해하고 요구사항 정의부터 개발·운영까지 혼자 담당한 첫 풀 오너십 경험입니다.</p>
+        <p>원단 판매 현장에서 수기로 관리되던 업무를 직접 전산화했습니다.</p>
+        <ul>
+          <li>장부·재고·거래 관리 전산화 — 사내 ERP</li>
+          <li>요구사항 정의부터 개발·운영까지 단독 담당 — 첫 풀 오너십 경험</li>
+        </ul>
       </div>
 
       <div class="tl rv">

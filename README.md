@@ -32,9 +32,21 @@
 
 블록체인 메인넷과 dApp, 서비스 웹의 프론트엔드를 담당했습니다.
 
-- **피르마체인 · Firma Station (2021.09–2024.08)** ([Google Play](https://play.google.com/store/apps/details?id=com.firma_station_mobile&hl=ko) · [App Store](https://apps.apple.com/kr/app/firma-station/id1611660902)) — 퍼블릭 메인넷 모바일 지갑 앱(스테이킹·거버넌스), 테스트넷 Faucet, VestingAccount용 Genesis Convert 도구, IBC 데이터 시각화·분석 웹, BWB NFT 갤러리, 랜딩 (React/TS, React Native, Apollo GraphQL, Ledger, Chain SDK)
-- **BSU (Baby Shark Universe) (2023.12–2024.08)** — 이더리움 기반 NFT·토큰 서비스 허브. NFT·토큰 에어드랍, ERC20 토크노믹스 관리 웹, 스마트 컨트랙트 배포·관리·테스트 툴 (React/TS, Immutable X·이더리움, MetaMask, ERC20)
-- **도뉴 (DONUE) (2021.08–2024.08)** ([donue.co.kr](https://donue.co.kr/)) — 전자계약 SaaS 랜딩 및 피르마체인 기반 계약서 위·변조 검증 도구 (React/TS, Gatsby, 피르마체인 검증, crypto-js)
+- **피르마체인 · Firma Station (2021.09–2024.08)** ([Google Play](https://play.google.com/store/apps/details?id=com.firma_station_mobile&hl=ko) · [App Store](https://apps.apple.com/kr/app/firma-station/id1611660902)) — React/TS, React Native, Apollo GraphQL, Ledger, Chain SDK
+  - 피르마체인 모바일 지갑 앱 — 스테이킹·거버넌스·생체인증
+  - 테스트넷 Faucet 웹 서비스
+  - VestingAccount용 Genesis Convert 도구
+  - IBC 데이터 시각화·분석 웹
+  - BWB 행사용 NFT 갤러리
+  - 피르마체인 랜딩 페이지
+- **BSU (Baby Shark Universe) (2023.12–2024.08)** — React/TS, Immutable X·이더리움, MetaMask, ERC20
+  - 이더리움 기반 블록체인 서비스 허브
+  - NFT·토큰 에어드랍 서비스
+  - ERC20 토크노믹스 관리 웹
+  - 스마트 컨트랙트 배포·관리·테스트 툴 — NFT·에어드랍·이벤트·소각
+- **도뉴 (DONUE) (2021.08–2024.08)** ([donue.co.kr](https://donue.co.kr/)) — React/TS, Gatsby, crypto-js
+  - 도뉴 서비스 랜딩 페이지
+  - 피르마체인 기반 계약서 위·변조 검증 도구 — 문서 해시를 블록체인에 기록해 법적 효력 검증
 
 ### 그 이전
 - **경진텍스 (2016.02 ~ 2021.06)** — 원단 판매 현장의 수기 장부·재고·거래 업무를 직접 전산화(사내 ERP). 요구사항 정의부터 개발·운영까지 단독 담당한 첫 풀 오너십 경험
