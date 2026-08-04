@@ -32,9 +32,9 @@
 
 블록체인 메인넷과 dApp, 서비스 웹의 프론트엔드를 담당했습니다.
 
-- **피르마체인 · Firma Station** ([Google Play](https://play.google.com/store/apps/details?id=com.firma_station_mobile&hl=ko) · [App Store](https://apps.apple.com/kr/app/firma-station/id1611660902)) — 퍼블릭 메인넷 모바일 지갑 앱(스테이킹·거버넌스), 테스트넷 Faucet, VestingAccount용 Genesis Convert 도구, IBC 데이터 시각화·분석 웹, BWB NFT 갤러리, 랜딩 (React/TS, React Native, Apollo GraphQL, Ledger, Chain SDK)
-- **BSU (Baby Shark Universe)** — 이더리움 기반 NFT·토큰 서비스 허브. NFT·토큰 에어드랍, ERC20 토크노믹스 관리 웹, 스마트 컨트랙트 배포·관리·테스트 툴 (React/TS, Immutable X·이더리움, MetaMask, ERC20)
-- **도뉴 (DONUE)** ([donue.co.kr](https://donue.co.kr/)) — 전자계약 SaaS 랜딩 및 피르마체인 기반 계약서 위·변조 검증 도구 (React/TS, Gatsby, 피르마체인 검증, crypto-js)
+- **피르마체인 · Firma Station (2021.09–2024.08)** ([Google Play](https://play.google.com/store/apps/details?id=com.firma_station_mobile&hl=ko) · [App Store](https://apps.apple.com/kr/app/firma-station/id1611660902)) — 퍼블릭 메인넷 모바일 지갑 앱(스테이킹·거버넌스), 테스트넷 Faucet, VestingAccount용 Genesis Convert 도구, IBC 데이터 시각화·분석 웹, BWB NFT 갤러리, 랜딩 (React/TS, React Native, Apollo GraphQL, Ledger, Chain SDK)
+- **BSU (Baby Shark Universe) (2023.12–2024.08)** — 이더리움 기반 NFT·토큰 서비스 허브. NFT·토큰 에어드랍, ERC20 토크노믹스 관리 웹, 스마트 컨트랙트 배포·관리·테스트 툴 (React/TS, Immutable X·이더리움, MetaMask, ERC20)
+- **도뉴 (DONUE) (2021.08–2024.08)** ([donue.co.kr](https://donue.co.kr/)) — 전자계약 SaaS 랜딩 및 피르마체인 기반 계약서 위·변조 검증 도구 (React/TS, Gatsby, 피르마체인 검증, crypto-js)
 
 ### 그 이전
 - **경진텍스 (2016.02 ~ 2021.06)** — 원단 판매 현장의 수기 장부·재고·거래 업무를 직접 전산화(사내 ERP). 요구사항 정의부터 개발·운영까지 단독 담당한 첫 풀 오너십 경험
@@ -46,7 +46,7 @@
 
 ## 성과 (Impact)
 
-- **대규모 트래픽 대응 (마이비 애드체인)** — 빠른 출시를 위해 최적화 없이 런칭된 오퍼월을, 매체 규모 확장에 맞춰 단계적으로 최적화(첫 적용 앱 DAU 약 1만 → 똑닥 약 10만 1차 최적화 → 최대 고객 케이뱅크 앱 DAU 약 100만·오퍼월 평균 DAU 약 30만 상정). 첫 진입 통신량 약 80%↓(29→6건) — React Query 캐싱·중복 제거 + IntersectionObserver lazy-load + 스켈레톤을 kill-switch 기반 점진 적용. 서버 최적화 병행으로 처리 한계 2~3천 → 5천 RPS(DB 피크 50%↓)로 확대. 부하 테스트용 유저 시나리오·엔드포인트 가중치 매트릭스 직접 작성.
+- **대규모 트래픽 대응 (마이비 애드체인)** — 케이뱅크(앱 DAU 약 100만·오퍼월 30만 상정) 대비가 필요하다고 판단, 프론트엔드 담당으로서 통신 구조 개선을 **직접 제안**. 대안 2가지(useEffect 관리 강화 vs React Query 도입)를 검토해 구조적으로 재발을 막는 후자를 선택, kill-switch 기반 점진 적용으로 리스크 통제. 유저 관점으로 직접 사용하며 QA와 함께 시나리오를 도출해 부하 테스트 기준(유저 시나리오·엔드포인트 가중치 매트릭스)으로 정리. 결과: 첫 진입 통신량 약 80%↓(29→6건), 서버 최적화 병행 처리 한계 2~3천→5,000 RPS(DB 피크 50%↓) — 1금융권 트래픽 수용의 기술적 전제 확보.
 - **앱 안정성·시작 성능 (마이비)** — 외주로 급히 런칭된 초기 앱을 인하우스 체제로 전환하며 안정화. Android 사용자 인지 비정상 종료율 약 80%↓ (출시 초기 최고 3%대 → 0.62%), 콜드 스타트 지연 발생률 약 70%↓ (최고 약 18% → 5.4%), 동종 앱 중앙값 수준 안착. (Play Console)
 
 ## 작업 방식
