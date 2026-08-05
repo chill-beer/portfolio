@@ -115,6 +115,8 @@
   .metric .v{font-size:19px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
   .metric .v b{color:var(--accent)}
   .metric .k{font-size:11px;color:var(--muted);margin-top:2px;font-weight:500}
+  .metric.up{background:rgba(6,181,117,.10);border-color:rgba(6,181,117,.38)}
+  .metric.up .v,.metric.up .v b{color:#2FD99F}
 
   .store{display:flex;flex-wrap:wrap;gap:9px}
   .store a{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;
@@ -409,8 +411,8 @@
           <div class="scope">성능 · 가용성</div>
         </div>
         <div class="metrics">
-          <div class="metric"><div class="v"><b>80%↓</b></div><div class="k">첫 진입 통신량 (29→6건)</div></div>
-          <div class="metric"><div class="v"><b>약 2배</b></div><div class="k">처리량 2~3천→5,000 RPS</div></div>
+          <div class="metric up"><div class="v"><b>80%↓</b></div><div class="k">첫 진입 통신량 (29→6건)</div></div>
+          <div class="metric up"><div class="v"><b>약 2배</b></div><div class="k">처리량 2~3천→5,000 RPS</div></div>
           <div class="metric"><div class="v">100만</div><div class="k">최대 매체 앱 DAU (케이뱅크)</div></div>
           <div class="metric"><div class="v">30만</div><div class="k">오퍼월 평균 DAU (상정)</div></div>
         </div>
@@ -435,8 +437,8 @@
           <div class="scope">안정성 · 리텐션</div>
         </div>
         <div class="metrics">
-          <div class="metric"><div class="v"><b>80%↓</b></div><div class="k">비정상 종료율 (최고 3%대→0.62%)</div></div>
-          <div class="metric"><div class="v"><b>70%↓</b></div><div class="k">콜드 스타트 지연 (18%→5.4%)</div></div>
+          <div class="metric up"><div class="v"><b>80%↓</b></div><div class="k">비정상 종료율 (최고 3%대→0.62%)</div></div>
+          <div class="metric up"><div class="v"><b>70%↓</b></div><div class="k">콜드 스타트 지연 (18%→5.4%)</div></div>
           <div class="metric"><div class="v">동종 앱</div><div class="k">중앙값 수준 안착</div></div>
         </div>
         <div class="par">
@@ -481,13 +483,13 @@
           <div class="scope">사업 방향 · 데이터 검증</div>
         </div>
         <div class="metrics">
-          <div class="metric"><div class="v"><b>+57%</b></div><div class="k">월 CPA 매출</div></div>
-          <div class="metric"><div class="v"><b>+35%</b></div><div class="k">일평균 참여자</div></div>
-          <div class="metric"><div class="v"><b>+19%</b></div><div class="k">CPA ARPDAU</div></div>
-          <div class="metric"><div class="v"><b>6.3배</b></div><div class="k">참여자 D30 리텐션 (vs 미참여)</div></div>
+          <div class="metric up"><div class="v"><b>+57%</b></div><div class="k">월 CPA 매출</div></div>
+          <div class="metric up"><div class="v"><b>+35%</b></div><div class="k">일평균 참여자</div></div>
+          <div class="metric up"><div class="v"><b>+19%</b></div><div class="k">CPA ARPDAU</div></div>
+          <div class="metric up"><div class="v"><b>6.3배</b></div><div class="k">참여자 D30 리텐션 (vs 미참여)</div></div>
         </div>
         <div class="par">
-          <p><span class="lab">제안</span><span style="color:var(--fg-2);font-size:14.5px;line-height:1.75">만드는 사람이 유저 관점을 잃으면 개선 우선순위가 흔들린다고 판단 — 전 직원이 마이비를 유저로서 직접 사용하며 불편·개선점을 발굴하는 도그푸딩 프로그램을 설계·제안. 참여 동기를 위해 사내 랭킹전 형태로 게이미피케이션해 운영, 유저 친화적 기획·운영 개선점을 찾는 상시 장치로 정착.</span></p>
+          <p><span class="lab">제안</span><span style="color:var(--fg-2);font-size:14.5px;line-height:1.75">기능 개선의 우선순위가 내부 추측에 의존하고 있다고 판단, 판단 기준을 '실제 유저 경험'으로 옮기기 위해 전 직원이 마이비를 유저로서 직접 사용하는 도그푸딩 프로그램을 설계·제안. 참여율을 끌어올리기 위해 리워드 획득 순위를 겨루는 사내 랭킹전 형식으로 게이미피케이션했고, 여기서 수집된 불편·개선점을 기획·운영 백로그로 연결하는 상시 피드백 채널로 정착 — 아래 '발견'은 이 채널이 낸 첫 성과.</span></p>
           <p><span class="lab">발견</span><span style="color:var(--fg-2);font-size:14.5px;line-height:1.75">방치되어 있던 Offerwall의 가치가 재발견되어 사업 운영 방향 결정으로 이어짐. 이 방향은 애드체인에도 적용되어 Offerwall(CPA)의 중요도가 높아지는 계기가 됨.</span></p>
           <p><span class="lab">검증</span><span style="color:var(--fg-2);font-size:14.5px;line-height:1.75">신규 가입 코호트 34,871명 세그먼트 분석 — 가입 7일 내 오퍼월 참여자(2.6%)는 미참여자 대비 D30 리텐션 6.3배(36.6% vs 5.8%), 30일 매출기여 포인트 37.6배, 캐시아웃 전환 10.8배의 고가치 유저임을 확인. Offerwall 중심 운영의 수치 근거로 제시.</span></p>
           <p><span class="lab">성과</span><span style="color:var(--fg-2);font-size:14.5px;line-height:1.75">애드체인 Offerwall(CPA) 중심 운영 전환 후 한 달 만에 월 CPA 매출 +57%, 일평균 참여자 +35%, CPA ARPDAU +19%. 신규 매체를 제외한 기존 매체 기준으로도 +53% — 증가분의 93%가 운영 개선 자체 성과.</span></p>
