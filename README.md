@@ -28,10 +28,10 @@
 - **안정성·시작 성능** — Android 비정상 종료율 약 80%↓ (출시 초기 최고 3%대 → 0.62%), 콜드 스타트 지연 약 70%↓ (최고 약 18% → 5.4%)
 - **인앱 웹서비스 다수** — 쇼핑 적립·가입/멤버십·퀴즈/미션·게임/이벤트·배너/프로모션 등 기능 단위 React/TS 웹
 
-### 허니머니 (HoneyMoney) — 신규 리워드 앱 · 0→1
+### 허니머니 (HoneyMoney) — 신규 리워드 앱 개발 및 런칭
 > 📲 [Google Play](https://play.google.com/store/apps/details?id=world.oneself.app.android) · [App Store](https://apps.apple.com/kr/app/id6831585490) · [honey-money.app](https://honey-money.app)
 
-만보기·출석·미니게임으로 '허니'를 모아 '머니'(1머니=1원)로 교환하는 신규 앱테크. 초기 버전부터 그랜드 오픈까지 0→1 런칭 스프린트 참여. (React Native/TypeScript, OTA 운영)
+만보기·출석·미니게임으로 '허니'를 모아 '머니'(1머니=1원)로 교환하는 신규 앱테크. 초기 버전부터 그랜드 오픈까지 개발과 런칭 전 과정 참여. (React Native/TypeScript, OTA 운영)
 - 상점·마이페이지·계정 복구 등 핵심 플로우 구현
 - 돈모으기 미니게임(벌집 흔들기·꽃 고르기·도형 그리기·시간 맞추기·꿀벌의 행운길) · 아케이드 자체게임(수박 만들기·꿀벌 달리기)
 - 더모으기 멀티미션(CPA) · 온보딩 개선 · OTA 운영 배포
